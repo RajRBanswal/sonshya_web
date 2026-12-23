@@ -187,6 +187,16 @@
     border-radius: 3rem;
 }
 
+
+.page-header {
+    padding-top: 18rem;
+    padding-bottom: 12rem;
+    background: url(../img/carousal/img\ all\ files.jpeg) top right no-repeat;
+    background-size: cover;
+    margin-bottom: 0rem !important;
+    text-align: left;
+}
+
 @media (max-width: 768px) {
     #header-carousel .carousel-item {
         position: relative;
@@ -199,14 +209,16 @@
         height: 100%;
         object-fit: cover;
     }
+
+    .page-header {
+        padding-top: 10rem;
+        padding-bottom: 18rem;
+        background: url(../img/carousal/mobile\ view\ img.png) top right no-repeat;
+        background-size: cover;
+    }
 }
 
-.page-header {
-    padding-top: 12rem;
-    padding-bottom: 6rem;
-    background: url(../img/carousel-1.jpg) top right no-repeat;
-    background-size: cover;
-}
+
 
 .breadcrumb-item+.breadcrumb-item::before {
     color: #999999;
@@ -301,54 +313,244 @@
 
 
 /*** Testimonial ***/
-.testimonial-carousel .owl-item .testimonial-item img {
-    width: 60px;
-    height: 60px;
+
+/* =================================
+   SONSHYA FAQ SECTION START
+================================= */
+
+.sonshya-faq-section {
+    padding: 90px 20px;
+    background: #f7faf6;
+    font-family: 'Poppins', Arial, sans-serif;
 }
 
-.testimonial-carousel .owl-item .testimonial-item,
-.testimonial-carousel .owl-item .testimonial-item * {
-    transition: .5s;
+.faq-container {
+    max-width: 1000px;
+    margin: auto;
 }
 
-.testimonial-carousel .owl-item.center .testimonial-item {
-    background: var(--primary) !important;
+/* Heading */
+
+.faq-heading {
+    text-align: center;
+    margin-bottom: 50px;
 }
 
-.testimonial-carousel .owl-item.center .testimonial-item * {
-    color: #FFFFFF !important;
+.faq-tag {
+    display: inline-block;
+    color: #39834b;
+    background: #e8f4e9;
+    padding: 9px 20px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    margin-bottom: 18px;
 }
 
-.testimonial-carousel .owl-item.center .testimonial-item i {
-    color: var(--secondary) !important;
+.faq-heading h2 {
+    font-size: 40px;
+    font-weight: 700;
+    color: #153c27;
+    margin: 0 0 15px;
 }
 
-.testimonial-carousel .owl-nav {
-    margin-top: 30px;
+.faq-heading h2 span {
+    color: #55a65e;
+}
+
+.faq-heading p {
+    color: #777;
+    font-size: 15px;
+    line-height: 1.8;
+    max-width: 650px;
+    margin: auto;
+}
+
+/* FAQ Content */
+
+.faq-content {
+    width: 100%;
+}
+
+.faq-item {
+    background: #ffffff;
+    border: 1px solid #e5eee5;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.faq-item:hover {
+    border-color: #65aa6c;
+    box-shadow: 0 5px 20px rgba(38, 100, 48, 0.07);
+}
+
+.faq-item.active {
+    border-color: #5ba767;
+    box-shadow: 0 5px 20px rgba(38, 100, 48, 0.08);
+}
+
+/* Question Button */
+
+.faq-question {
+    width: 100%;
+    padding: 23px 25px;
+    background: transparent;
+    border: none;
+    outline: none;
     display: flex;
-    justify-content: center;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    text-align: left;
+    cursor: pointer;
+    color: #193d29;
+    font-size: 16px;
+    font-weight: 600;
+    font-family: inherit;
 }
 
-.testimonial-carousel .owl-nav .owl-prev,
-.testimonial-carousel .owl-nav .owl-next {
-    margin: 0 12px;
-    width: 50px;
-    height: 50px;
+.faq-question:hover {
+    color: #55a65e;
+}
+
+/* Plus Minus Icon */
+
+.faq-icon {
+    min-width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: #eaf5eb;
+    color: #39834b;
     display: flex;
     align-items: center;
     justify-content: center;
-    color: var(--dark);
-    border: 2px solid var(--primary);
-    border-radius: 50px;
-    font-size: 18px;
-    transition: .5s;
+    font-size: 22px;
+    font-weight: 400;
+    transition: all 0.3s ease;
 }
 
-.testimonial-carousel .owl-nav .owl-prev:hover,
-.testimonial-carousel .owl-nav .owl-next:hover {
-    color: #FFFFFF;
-    background: var(--primary);
+.faq-item.active .faq-icon {
+    background: #39834b;
+    color: #ffffff;
 }
+
+/* Answer */
+
+.faq-answer {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.35s ease;
+}
+
+.faq-answer p {
+    padding: 0 25px 23px;
+    margin: 0;
+    color: #707a72;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+/* Contact Box */
+
+.faq-contact {
+    text-align: center;
+    background: #173e29;
+    padding: 40px 20px;
+    border-radius: 15px;
+    margin-top: 55px;
+}
+
+.faq-contact h3 {
+    color: #ffffff;
+    font-size: 25px;
+    margin: 0 0 12px;
+}
+
+.faq-contact p {
+    color: #d5e4d8;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.faq-contact-btn {
+    display: inline-block;
+    text-decoration: none;
+    color: #ffffff;
+    background: #58a865;
+    padding: 13px 28px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.faq-contact-btn:hover {
+    background: #ffffff;
+    color: #173e29;
+    transform: translateY(-3px);
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+    .sonshya-faq-section {
+        padding: 60px 15px;
+    }
+
+    .faq-heading h2 {
+        font-size: 30px;
+    }
+
+    .faq-heading p {
+        font-size: 14px;
+    }
+
+    .faq-question {
+        padding: 18px 15px;
+        font-size: 14px;
+    }
+
+    .faq-answer p {
+        padding: 0 15px 20px;
+        font-size: 13px;
+    }
+
+    .faq-contact {
+        padding: 35px 15px;
+    }
+
+    .faq-contact h3 {
+        font-size: 21px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .faq-heading h2 {
+        font-size: 25px;
+    }
+
+    .faq-tag {
+        font-size: 10px;
+    }
+
+    .faq-question {
+        font-size: 13px;
+    }
+
+    .faq-icon {
+        min-width: 28px;
+        height: 28px;
+        font-size: 19px;
+    }
+}
+
+/* --------- Sonshya FAQ Css end--------------- */
+
 
 
 /*** Footer ***/
@@ -1064,7 +1266,7 @@ body {
 }
 
 .country-card img {
-       width: 184px;
+    width: 184px;
     height: 91px;
     object-fit: contain;
     margin-bottom: 11px;
@@ -1176,7 +1378,7 @@ body {
 .submit-btn {
     width: 100%;
     padding: 15px;
-    background:green;
+    background: green;
     border: none;
     border-radius: 7px;
     font-size: 16px;
@@ -1466,7 +1668,8 @@ body {
 .dark-card .vision-number {
     color: var(--primary);
 }
-#visit-now-btn{
+
+#visit-now-btn {
     border: 1px solid #ffffff;
 }
 

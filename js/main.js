@@ -117,45 +117,45 @@ document.addEventListener("DOMContentLoaded", function () {
 
 // <!-- Stats Section Start -->
 
-document.addEventListener("DOMContentLoaded", function () {
+// document.addEventListener("DOMContentLoaded", function () {
 
-    const counters = document.querySelectorAll(".stats-counter");
+//     const counters = document.querySelectorAll(".stats-counter");
 
-    const observer = new IntersectionObserver((entries, observer) => {
+//     const observer = new IntersectionObserver((entries, observer) => {
 
-        entries.forEach(entry => {
+//         entries.forEach(entry => {
 
-            if (!entry.isIntersecting) return;
+//             if (!entry.isIntersecting) return;
 
-            const counter = entry.target;
-            const target = Number(counter.getAttribute("data-count"));
+//             const counter = entry.target;
+//             const target = Number(counter.getAttribute("data-count"));
 
-            if (!Number.isFinite(target)) return;
+//             if (!Number.isFinite(target)) return;
 
-            let current = 0;
-            const duration = 1500;
-            const increment = target / (duration / 16);
+//             let current = 0;
+//             const duration = 1500;
+//             const increment = target / (duration / 16);
 
-            function updateCounter() {
+//             function updateCounter() {
 
-                current += increment;
+//                 current += increment;
 
-                if (current < target) {
-                    counter.textContent = Math.floor(current);
-                    requestAnimationFrame(updateCounter);
-                } else {
-                    counter.textContent = target;
-                }
-            }
+//                 if (current < target) {
+//                     counter.textContent = Math.floor(current);
+//                     requestAnimationFrame(updateCounter);
+//                 } else {
+//                     counter.textContent = target;
+//                 }
+//             }
 
-            updateCounter();
-            observer.unobserve(counter);
-        });
+//             updateCounter();
+//             observer.unobserve(counter);
+//         });
 
-    }, { threshold: 0.2 });
+//     }, { threshold: 0.2 });
 
-    counters.forEach(counter => observer.observe(counter));
+//     counters.forEach(counter => observer.observe(counter));
 
-});
+// });
 
 // <!-- Stats Section End -->

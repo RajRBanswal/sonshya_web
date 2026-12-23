@@ -88,6 +88,8 @@
 /*** Navbar ***/
 .fixed-top {
     transition: .5s;
+
+    background-color: #ffffffb3;
 }
 
 .top-bar {
@@ -1054,7 +1056,7 @@ body {
     background: #ffffff;
     border: 1px solid #dce5d8;
     border-radius: 15px;
-    padding: 30px 15px;
+    padding: 16px 15px 14px 17px;
     min-height: 200px;
     text-align: center;
     box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
@@ -1062,10 +1064,10 @@ body {
 }
 
 .country-card img {
-    width: 100px;
-    height: 65px;
+       width: 184px;
+    height: 91px;
     object-fit: contain;
-    margin-bottom: 20px;
+    margin-bottom: 11px;
 }
 
 .country-card h4 {

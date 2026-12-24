@@ -2626,7 +2626,7 @@ body {
 /* <!-- ===== CUSTOMER REVIEWS SECTION End ===== --> */
 
 .variety-card {
-    height: 150px;
+    height: 200px;
     display: flex;
     flex-direction: column;
 }

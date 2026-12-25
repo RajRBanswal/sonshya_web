@@ -2630,3 +2630,25 @@ body {
     display: flex;
     flex-direction: column;
 }
+
+.dropdown-menu.products-dropdown-menu.show {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(180px, 1fr));
+    min-width: 400px;
+    padding: 10px;
+}
+
+.products-dropdown-menu .dropdown-item {
+    white-space: nowrap;
+    padding: 8px 15px;
+}
+
+@media (min-width: 992px) {
+    .navbar .nav-item.dropdown:hover > .products-dropdown-menu,
+    .navbar .nav-item.dropdown:focus-within > .products-dropdown-menu {
+        display: grid !important;
+        grid-template-columns: repeat(2, 1fr);
+        width: 420px;
+        min-width: 420px;
+    }
+}

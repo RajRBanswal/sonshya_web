@@ -86,14 +86,16 @@
     font-weight: normal;
 }
 
-.download-btn{
-     color: #FFFFFF;
+.download-btn {
+    color: #FFFFFF;
     background-color: #155d34;
- padding: 15px 38px;
+    padding: 15px 38px;
     border-radius: 50px;
     transition: background-color 0.25s ease, transform 0.2s ease, box-shadow 0.25s ease;
-    box-shadow: 0 6px 18px rgba(19, 88, 46, 0.18);}
-    .download-btn:hover {
+    box-shadow: 0 6px 18px rgba(19, 88, 46, 0.18);
+}
+
+.download-btn:hover {
     background-color: #162B1D;
     transform: translateY(-2px);
     box-shadow: 0 10px 22px rgba(22, 43, 29, 0.25);
@@ -152,6 +154,7 @@
         margin-top: 10px;
         border-top: 1px solid rgba(0, 0, 0, .07);
         background: #FFFFFF;
+        overflow: auto;
     }
 
     .navbar .navbar-nav .nav-link {
@@ -197,6 +200,9 @@
         border: none;
         box-shadow: none;
         padding: 5px 0;
+        grid-template-columns: 1fr !important;
+        width: 305px;
+        height: 350px;
     }
 
     .navbar .dropdown-item {
@@ -2634,8 +2640,12 @@ body {
 .dropdown-menu.products-dropdown-menu.show {
     display: grid;
     grid-template-columns: repeat(2, minmax(180px, 1fr));
-    min-width: 400px;
+    grid-template-columns: 1fr !important;
+    min-width: 250px;
     padding: 10px;
+    height: 350px;
+    overflow: auto;
+    width: 305px;
 }
 
 .products-dropdown-menu .dropdown-item {
@@ -2644,11 +2654,16 @@ body {
 }
 
 @media (min-width: 992px) {
-    .navbar .nav-item.dropdown:hover > .products-dropdown-menu,
-    .navbar .nav-item.dropdown:focus-within > .products-dropdown-menu {
+    
+    .navbar .nav-item.dropdown:hover>.products-dropdown-menu,
+    .navbar .nav-item.dropdown:focus-within>.products-dropdown-menu {
         display: grid !important;
         grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: 1fr !important;
         width: 420px;
-        min-width: 420px;
+        min-width: 250px;
+        padding: 10px;
+        height: 350px;
+        overflow: auto;
     }
 }
